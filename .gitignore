@@ -12,12 +12,9 @@ staticfiles/
 
 # Environment secrets
 .env
-.venv
 env/
-venv/
 ENV/
 env.bak/
-venv.bak/
 
 # Distributions / packages
 *.egg-info/
